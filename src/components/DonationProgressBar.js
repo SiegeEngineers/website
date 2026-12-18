@@ -60,7 +60,7 @@ export function getDonationStats() {
   //TODO: Get total donated amount.
   const initialMoney2026 = 385.02;
   const extraCosts2026 = 0;
-  const moneyReceivedSince = 85.00;
+  const moneyReceivedSince = 135.43;
   const availableFunds = [];
   let sum = initialMoney2026 - extraCosts2026 + moneyReceivedSince;
   while (sum > annualCost) {
