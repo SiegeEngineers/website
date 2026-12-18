@@ -30,14 +30,14 @@
   ],
   "costs": {
     "currency": "€",
-    "total": 117.65,
+    "total": 95.55,
     "lineitems": [
       {
-        "amount": 21.65,
+        "amount": 23.55,
         "description": "Domain"
       },
       {
-        "amount": 96.00,
+        "amount": 72.00,
         "description": "Deployment"
       }
     ]

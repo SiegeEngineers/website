@@ -29,18 +29,18 @@
   ],
   "costs": {
     "currency": "€",
-    "total": 108.91,
+    "total": 173.19,
     "lineitems": [
       {
-        "amount": 19.16,
+        "amount": 22.84,
         "description": "siegeengieers.org"
       },
       {
-        "amount": 29.75,
+        "amount": 30.35,
         "description": "aoe2.se"
       },
       {
-        "amount": 60.00,
+        "amount": 120.00,
         "description": "Deployment"
       }
     ]
